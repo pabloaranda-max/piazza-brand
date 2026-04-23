@@ -1,0 +1,10 @@
+:root {
+  --brand-green:   #2f3e1e;
+  --brand-wine:    #9b1e21;
+  --brand-bone:    #eee3ca;
+  --brand-yellow:  #efa91e;
+  --brand-ink:     #1f2916;
+  --brand-paper:   #fffdf8;
+  --brand-border:  rgba(47, 62, 30, 0.14);
+  --brand-shadow:  0 4px 20px rgba(47, 62, 30, 0.09);
+}
